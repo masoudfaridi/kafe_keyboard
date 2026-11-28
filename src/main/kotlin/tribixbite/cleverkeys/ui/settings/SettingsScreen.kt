@@ -226,8 +226,8 @@ internal fun SettingsActivity.SettingsScreen() {
                 }
             }
 
-            // Kafe: the tutorial is the first item.
-            tribixbite.cleverkeys.kafe.KafeTutorialSettingsItem()
+            // Kafe: Kafe's block (tutorials, key preview) is the first item.
+            tribixbite.cleverkeys.kafe.KafeSettingsSection()
 
             // Test Keyboard Section (#1134: test input without leaving settings)
             TestKeyboardSection()

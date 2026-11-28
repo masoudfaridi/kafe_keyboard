@@ -1040,6 +1040,8 @@ private fun CustomTextInputSection(
                     )
                 }
             }
+            // Kafe: Persian and English quick characters (appended).
+            tribixbite.cleverkeys.kafe.KafeQuickTexts(text, ShortSwipeMapping.MAX_ACTION_LENGTH, onTextChange)
         }
     }
 }
